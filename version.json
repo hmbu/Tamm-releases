@@ -1,0 +1,7 @@
+{
+  "version": "0.12.0",
+  "buildNumber": 14,
+  "apkFile": "Tamm-v0.12.0-arm64.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/hmbu/Tamm-releases/main/Tamm-v0.12.0-arm64.apk",
+  "releaseNotes": "v0.12.0: كرة ثلاثية الأبعاد حقيقية على GPU GLSL 460 Shader (6 أشكال بريميوم) + شريط سفلي زجاجي مدمج + تنظيف وتوحيد كل الشاشات وفق DESIGN.md."
+}
