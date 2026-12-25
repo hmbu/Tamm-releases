@@ -1,7 +1,7 @@
 {
-  "version": "0.13.0",
-  "buildNumber": 15,
-  "apkFile": "Tamm-v0.13.0-arm64.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/hmbu/Tamm-releases/main/Tamm-v0.13.0-arm64.apk",
-  "releaseNotes": "v0.13.0: دمج أشكال الضوء الحيّة من Claude (12 شكل GPU بشفافية 100% — خيوط الضوء، الكرة المتوهجة، نبضة تمّ، موجة الصوت، المدارات، الهالة + 6 أشكال زجاجية/لؤلؤية) + بروز الكرة في الشريط السفلي ومزامنتها الفورية مع استوديو الكرة + التسجيل الفوري في نفس المكان بدون فتح نافذة منفصلة."
+  "version": "0.14.0",
+  "buildNumber": 16,
+  "apkFile": "Tamm-v0.14.0-arm64.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/hmbu/Tamm-releases/main/Tamm-v0.14.0-arm64.apk",
+  "notes": "v0.14.0: تسريع استجابة الذكاء إلى ~1 ثانية + تسجيل دخول بحساب قوقل فقط قبل الترحيب + إصلاح الأونبوردينق بالذكاء الحقيقي + 5 ويدجتات تفاعلية حقيقية للشاشة الرئيسية."
 }
