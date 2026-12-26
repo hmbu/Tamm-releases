@@ -1,7 +1,7 @@
 {
-  "version": "0.15.0",
-  "buildNumber": 17,
-  "apkFile": "Tamm-v0.15.0-arm64.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/hmbu/Tamm-releases/main/Tamm-v0.15.0-arm64.apk",
-  "notes": "v0.15.0: تعديل المهام والمواعيد الموجودة بالصوت مع معاينة قبل/بعد + تشغيل الملخص الصوتي عبر السيرفر (Gemini TTS) + زر التسجيل من الإعدادات السريعة + أزرار خلصت وبعد ساعة داخل الإشعار + تشفير مفتاح المالك بـ AES-256-GCM."
+  "version": "0.16.0",
+  "buildNumber": 18,
+  "apkFile": "Tamm-v0.16.0-arm64.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/hmbu/Tamm-releases/main/Tamm-v0.16.0-arm64.apk",
+  "notes": "v0.16.0: إضافة 6 أشكال جديدة فائقة الجودة للكرة (ياقوت منحوت، فقاعة الطيف، الحرير المخملي، كريستال الندى، غشاء السديم، ودوامة النيون) مع لوحتي ألوان جديدتين (ياقوت داكن وكوارتز وردي) ومزامنة فورية بين الشاشة الرئيسية وشريط التنقل."
 }
