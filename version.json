@@ -1,7 +1,7 @@
 {
-  "version": "0.14.0",
-  "buildNumber": 16,
-  "apkFile": "Tamm-v0.14.0-arm64.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/hmbu/Tamm-releases/main/Tamm-v0.14.0-arm64.apk",
-  "notes": "v0.14.0: تسريع استجابة الذكاء إلى ~1 ثانية + تسجيل دخول بحساب قوقل فقط قبل الترحيب + إصلاح الأونبوردينق بالذكاء الحقيقي + 5 ويدجتات تفاعلية حقيقية للشاشة الرئيسية."
+  "version": "0.15.0",
+  "buildNumber": 17,
+  "apkFile": "Tamm-v0.15.0-arm64.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/hmbu/Tamm-releases/main/Tamm-v0.15.0-arm64.apk",
+  "notes": "v0.15.0: تعديل المهام والمواعيد الموجودة بالصوت مع معاينة قبل/بعد + تشغيل الملخص الصوتي عبر السيرفر (Gemini TTS) + زر التسجيل من الإعدادات السريعة + أزرار خلصت وبعد ساعة داخل الإشعار + تشفير مفتاح المالك بـ AES-256-GCM."
 }
